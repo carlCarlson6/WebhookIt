@@ -1,0 +1,17 @@
+
+GET https://localhost:7126/api/hello
+Accept: application/json
+
+###
+
+GET https://localhost:7126/api/webhook/019b1db7-eb5d-74ef-a520-40429ddc2603/subscribe
+Accept: application/json
+
+###
+
+GET https://localhost:7126/api/webhook/faa4041c-6cbb-44fe-ab09-9e56f8227bdd
+Accept: application/json
+
+{
+    "algo_muy_importante": "annita es muy bonnita :3"
+}

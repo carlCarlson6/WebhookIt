@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "weiI1/4veLYljbCkedG07U7srSzh4kvRukhisE/qtag=",
+  "Source": "WebhookIt.App",
+  "BasePath": "_content/WebhookIt.App",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "WebhookIt.App/wwwroot",
+      "Source": "WebhookIt.App",
+      "ContentRoot": "/Users/carlosad/DEV/webhookit/WebhookIt.App/wwwroot/",
+      "BasePath": "_content/WebhookIt.App",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}
