@@ -4,7 +4,7 @@ namespace WebhookIt.BE;
 
 public class WebhookSubscriptions(ILogger<WebhookSubscriptions> logger)
 {
-    private readonly Dictionary<Guid, HttpContext> _subscriptions = new();
+    private readonly Dictionary<Guid, HttpContext> _subscriptions = [];
     
     public void Add(Guid webhookId, HttpContext ctx)
     {
